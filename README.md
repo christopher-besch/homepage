@@ -154,3 +154,5 @@ When things don't update properly, delete the cache.
     pending
 - [ ] https://xn--sr8hvo.ws/directory
     needs some auth
+- [ ] https://wndrlst.cards/
+    needs placed card
