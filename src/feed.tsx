@@ -66,7 +66,7 @@ export async function createFeed(articles: Article[]): Promise<void> {
         feed.addItem({
             title: a.title,
             id: a.link,
-            link: a.link,
+            link: getFullLoadPath(a.link),
             description: a.description,
             // content: post.content,
             author: [
