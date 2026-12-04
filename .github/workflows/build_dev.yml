@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - dev
+  workflow_dispatch:
 
 jobs:
   build:
@@ -19,7 +20,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
-          node-version: 24.11.1
+          node-version: 26.14.0
 
       - name: Install exiftool
         run: sudo apt-get update && sudo apt-get install -y exiftool
