@@ -76,7 +76,12 @@ export async function createFeed(articles: Article[]): Promise<void> {
                 chrisAuthor
             ],
             date: a.date,
-            image: getFullLoadPath(sizes[0]!.loadPath),
+            enclosure: {
+                url: getFullLoadPath(sizes[0]!.loadPath),
+                type: "image/webp",
+                // TODO: this should be the size of the image.
+                length: 0,
+            },
         });
     }));
 
