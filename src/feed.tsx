@@ -80,6 +80,7 @@ export async function createFeed(articles: Article[]): Promise<void> {
                 url: getFullLoadPath(sizes[0]!.loadPath),
                 type: "image/webp",
                 // TODO: this should be the size of the image.
+                // The problem is that we only know the size of the image pretty late and asynchronously
                 length: 0,
             },
         });
