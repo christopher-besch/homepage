@@ -60,5 +60,6 @@ async function prepareTalk(mdSrcPath: string): Promise<Talk> {
 
 export async function prepareTalks(): Promise<Talk[]> {
     const talkSrcPaths = await getTalksSrcPaths();
-    return await Promise.all(talkSrcPaths.map(prepareTalk));
+    return (await Promise.all(talkSrcPaths.map(prepareTalk)))
+        .sort((a, b) => b.date!.getTime() - a.date!.getTime());
 }

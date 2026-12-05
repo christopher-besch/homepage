@@ -141,5 +141,9 @@ export async function prepareArticles(): Promise<Article[]> {
     const articleSrcPaths = await getArticleSrcPaths();
     const unembeddedArticles = await Promise.all(articleSrcPaths.map(prepareArticle));
     const embeddings = await embedSentencesOnPool(unembeddedArticles.map(([_, p]) => p));
-    return unembeddedArticles.map(([a, _], i) => { return { ...a, embedding: embeddings[i]! }; });
+    return unembeddedArticles
+        .map(([a, _], i) => { return { ...a, embedding: embeddings[i]! }; })
+        .sort((a, b) =>
+            (b.date == undefined ? 0 : b.date!.getTime())
+            - (a.date == undefined ? 0 : a.date!.getTime()));
 }

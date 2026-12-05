@@ -65,5 +65,6 @@ async function prepareProject(mdSrcPath: string): Promise<Project> {
 
 export async function prepareProjects(): Promise<Project[]> {
     const projectsSrcPaths = await getProjectsSrcPaths();
-    return await Promise.all(projectsSrcPaths.map(prepareProject));
+    return (await Promise.all(projectsSrcPaths.map(prepareProject)))
+        .sort((a, b) => a.priority - b.priority);
 }

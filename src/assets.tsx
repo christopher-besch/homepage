@@ -37,7 +37,8 @@ export async function prepareImmichPortfolio(): Promise<Asset[]> {
             listed: true,
         });
     }
-    return assets;
+
+    return assets.sort((a, b) => b.rating - a.rating);
 
     // Doing all at the same time sounds nice but consumes so much memory that the OOM killer is a problem.
     // return await Promise.all(assetsWithoutEmbedding.map(async a => {
