@@ -39,7 +39,7 @@ const portraitWidths = [400, 800];
 // Secondly, the jump is not a big issue.
 const portraitMaxWidth = 500;
 
-interface ImageProps {
+export interface ImageProps {
     inputPath: string,
     lazy: boolean,
     // Should the background be left transparent (true) or an lqip (false)?

@@ -221,6 +221,8 @@ function resizeImageMultiple(
 }
 
 export interface ExportedImage {
+    originalWidth: number,
+    originalHeight: number,
     // a map from width to static resource path of the image with that width
     // Widths shall contain all wished for widths.
     // If the image is smaller than any of them, that width won't be used.
@@ -249,6 +251,8 @@ export async function convertImage(props: ConvertImageProps): Promise<ExportedIm
     }
 
     return {
+        originalWidth,
+        originalHeight,
         sizes: resizeImageMultiple(image, originalWidth, originalHeight, hash, props.widths),
         lqip: await getLqip(image, props.lqipWidth, props.lqipHeight),
         portraitSizes: portraitSizes
