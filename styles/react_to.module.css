@@ -13,7 +13,18 @@
     margin: 0 !important;
 }
 
+/* very similar to button */
 .react_to textarea {
-    height: 45px;
-    width: 200px;
+    height: 40px;
+    width: 190px;
+
+    border-style: solid;
+    border-color: var(--color-card-border);
+    border-radius: 1px;
+    border-width: 2px;
+    background-color: var(--color-card-bg);
+    padding: 5px;
+
+    color: var(--color-body-text);
+    text-decoration: none;
 }
