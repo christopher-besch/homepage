@@ -215,7 +215,7 @@ body {
     gap: 10px;
 }
 
-.layout_footer a {
+.layout_footer > * {
     padding: 2px 10px;
     border-radius: 3px;
     color: var(--color-navbar-text);
@@ -228,7 +228,7 @@ body {
 
 @media (max-width: 900px) {
     :root {
-        --layout-footer-height: 140px;
+        --layout-footer-height: 220px;
     }
 
     .layout_footer {
