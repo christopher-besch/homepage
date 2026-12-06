@@ -13,3 +13,8 @@
     width: auto;
     height: 100%;
 }
+
+.photo_page_text {
+    /* Needed because of /photography/f20c62de-4321-4591-979e-41af1802d598/ */
+    margin-top: 30px;
+}

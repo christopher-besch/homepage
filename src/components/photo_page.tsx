@@ -45,7 +45,7 @@ export default async function PhotoPage(props: PhotoPageProps): Promise<React.Re
             <div className="photo_page">
                 <Image {...imageProps} />
             </div>
-            <p>
+            <p className="photo_page_text">
                 shown in {Math.round(AreaFactor)}x reduced resolution; original: {originalWidth} x {originalHeight}
             </p>
             <ReactTo route={props.route} tags={props.assets[props.idx]!.tags.filter(t => t != "photography")} />
