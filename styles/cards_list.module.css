@@ -45,8 +45,13 @@
 }
 
 .cards_list_card img {
-    width: 100%;
+    width: calc(100% - 4px);
     height: auto;
+
+    border-style: solid;
+    border-color: var(--color-card-border);
+    border-width: 2px;
+    border-radius: 1px;
 }
 
 @media (max-width: 900px) {

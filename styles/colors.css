@@ -7,7 +7,7 @@
         --color-body-text: #1f2328;
         --color-hero-text: white;
         --color-card-bg: var(--color-navbar-bg);
-        --color-card-border: #9e9e9e;
+        --color-card-border: #1f2328;
         --color-text-link: #0969da;
         color-scheme: light;
     }
@@ -22,7 +22,7 @@
         --color-body-text: #f0f6fc;
         --color-hero-text: white;
         --color-card-bg: var(--color-navbar-bg);
-        --color-card-border: #656565;
+        --color-card-border: #f0f6fc;
         --color-text-link: #4493f8;
         color-scheme: dark;
     }
