@@ -55,6 +55,7 @@ When things don't update properly, delete the cache.
 
 # ToDo
 - [ ] rethink about page; add LinkedIn, ORCID, ham radio callsign to about
+- [ ] about&contact white on white
 - [ ] latest photos as well as best
 - [ ] update bookmarks
 - [x] claimer that no ai
