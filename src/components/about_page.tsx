@@ -23,6 +23,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
         <div className="markdown_body about_page">
             <p className="about_page_right"><em>Thirty seconds and counting.</em></p>
             <p className="about_page_right"><em>Astronauts reported, feels good.</em></p>
+            <hr />
 
             <p className="about_page_left">
                 Welcome to my place on the web!<br />
@@ -32,8 +33,10 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 Besides my job I'm pursuing a Masters degree in Informatics at the Karlsruhe Institute of Technology and am associated with research at the Chair for Embedded Systems.
             </p>
 
+            <hr />
             <p className="about_page_right"><em>T minus 25 seconds.</em></p>
             <p className="about_page_right"><em>Twenty seconds and counting.</em></p>
+            <hr />
 
             <p className="about_page_left">
                 Give me a chance at generally relaying what I enjoy working on:
@@ -79,8 +82,10 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 It doesn't just make the problem go away but enables us to build on top of it.
             </p>
 
+            <hr />
             <p className="about_page_right"><em>T minus 15 seconds, guidance is internal.</em></p>
             <p className="about_page_right"><em>12, 11, 10, 9, ignition sequence start...</em></p>
+            <hr />
 
             <p className="about_page_left">
                 What's more about me?
@@ -98,41 +103,45 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 And of course, there's a lot of love for my Significant Other, too.
             </p>
 
+            <hr />
             <p className="about_page_right"><em>...6, 5, 4, 3...</em></p>
             <p className="about_page_right"><em>...2, 1, zero, all engine running...</em></p>
+            <hr />
 
             <p className="about_page_left">
                 If you'd like to reach out, say <i>hi</i> via:
-                <ul>
-                    <li>
-                        <Link href="mailto:mail@chris-besch.com">mail@chris-besch.com</Link><br />
-                        (PGP: <Link href={"/pgp_pub_key.asc"}><em>9393 2AD1 1DCC 2CCB 4852 AE70 D610 18FF A38E 5AFA</em></Link>),
-                    </li>
-                    <li>
-                        <Link href="/articles/ham_radio/">DC8RIS</Link>,
-                    </li>
-                    <li>
-                        <Link href="https://codeberg.org/christopher-besch">codeberg.org/christopher-besch</Link>,
-                    </li>
-                    <li>
-                        <Link href="https://github.com/christopher-besch">github.com/christopher-besch</Link>,
-                    </li>
-                    <li>
-                        <Link href="https://orcid.org/0009-0009-5251-4269">
-                            <img
-                                src="/orcid_16x16.png"
-                                style={{ width: "1em", marginInlineStart: "0.5em" }}
-                                alt="ORCID iD icon" />
-                            orcid.org/0009-0009-5251-4269
-                        </Link> or
-                    </li>
-                    <li>
-                        <Link href="https://www.linkedin.com/in/christopher-besch">linkedin.com/in/christopher-besch</Link>.
-                    </li>
-                </ul>
             </p>
+            <ul className="about_page_left">
+                <li>
+                    <Link href="mailto:mail@chris-besch.com">mail@chris-besch.com</Link><br />
+                    (PGP: <Link href={"/pgp_pub_key.asc"}><em>9393 2AD1 1DCC 2CCB 4852 AE70 D610 18FF A38E 5AFA</em></Link>),
+                </li>
+                <li>
+                    <Link href="/articles/ham_radio/">DC8RIS</Link>,
+                </li>
+                <li>
+                    <Link href="https://orcid.org/0009-0009-5251-4269">
+                        <img
+                            src="/orcid_16x16.png"
+                            style={{ width: "1em", marginInlineStart: "0.5em" }}
+                            alt="ORCID iD icon" />
+                        orcid.org/0009-0009-5251-4269
+                    </Link> or
+                </li>
+                <li>
+                    <Link href="https://codeberg.org/christopher-besch">codeberg.org/christopher-besch</Link>,
+                </li>
+                <li>
+                    <Link href="https://github.com/christopher-besch">github.com/christopher-besch</Link>,
+                </li>
+                <li>
+                    <Link href="https://www.linkedin.com/in/christopher-besch">linkedin.com/in/christopher-besch</Link>.
+                </li>
+            </ul>
 
-            <p className="about_page_right"><em>LIFT-OFF! We have a lift-off, 32 minutes past the hour. Lift-off on Apollo 11.</em></p>
+            <hr />
+            <p className="about_page_right"><em>LIFT-OFF! We have a lift-off, 32 minutes past the hour.</em></p>
+            <p className="about_page_right"><em>Lift-off on Apollo 11.</em></p>
         </div>
     </Layout >;
 }
