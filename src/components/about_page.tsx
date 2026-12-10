@@ -122,8 +122,8 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 <li>
                     <Link href="https://orcid.org/0009-0009-5251-4269">
                         <img
+                            className="about_page_orcid"
                             src="/orcid_16x16.png"
-                            style={{ width: "1em", marginInlineStart: "0.5em" }}
                             alt="ORCID iD icon" />
                         orcid.org/0009-0009-5251-4269
                     </Link> or

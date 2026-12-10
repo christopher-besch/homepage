@@ -19,3 +19,10 @@
 .about_page_right {
     text-align: center;
 }
+
+.about_page_orcid {
+    width: 1em;
+    marginInlineStart: 0.5em;
+    margin-bottom: -0.15em;
+    margin-right: 0.2em;
+}

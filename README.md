@@ -54,12 +54,7 @@ When things don't update properly, delete the cache.
 - `npm run build`
 
 # ToDo
-- [ ] rethink about page; add LinkedIn, ORCID, ham radio callsign to about
-- [ ] about&contact white on white
-- [ ] about page: better orcid icon location
-- [ ] latest photos as well as best
 - [ ] update bookmarks
-- [x] claimer that no ai
 - [ ] add list of publications, maybe science page or above articles
 - [ ] add reference to RSS feed after each article; RSS article
 - [ ] pretty rss icon in footer
@@ -70,9 +65,7 @@ When things don't update properly, delete the cache.
 - [ ] emoji in font?
 - [ ] esweek presentation
 - [ ] link rott detector: check all outbound links
-- [x] reverse link rott detector: create sitemap, then check these possibly inbound links again later
 - [ ] ensure there are no https://chris-besch.com/something links and only /something links
-- [x] forbid AI training
 
 # Nope (or later)
 - [ ] multi size favicon
