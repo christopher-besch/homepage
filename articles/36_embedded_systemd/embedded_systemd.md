@@ -50,7 +50,7 @@ Raspberry Pi OS is based on Debian and runs sytemds as its init system.
 Therefore, these daemons are handled by *systemd units*.
 While, I could just disable all the units I don't want, it'd be cleaner to not have these programs in the first place.<br />
 And there are other reasons against Raspberry Pi OS:
-- Firstly, because of the real-time requirements, I want to use PREEMPT_RT, which I've already explained in my [Real-Time Linux on RISC-V article](https://chris-besch.com/articles/riscv_rt).
+- Firstly, because of the real-time requirements, I want to use PREEMPT_RT, which I've already explained in my [Real-Time Linux on RISC-V article](/articles/riscv_rt).
     This requires a custom kernel and I don't want to install a kernel on the device at runtime.
 - Secondly, Raspberry Pi OS uses cloud-init to perform configuration, e.g., username, password and WiFi setup.
     Those are the configurations you requested with the [rpi-imager](https://www.raspberrypi.com/software).
@@ -107,7 +107,7 @@ This leaves a pretty bare-bone image.
 Additionally, I added custom layers for all the things I need, as described below.
 
 ### Static Network Setup
-As my [Userspace's Role in Linux Networking article](https://chris-besch.com/articles/linux_networking) explains, on desktop Linux you have a network manager configuring your network dynamically.
+As my [Userspace's Role in Linux Networking article](/articles/linux_networking) explains, on desktop Linux you have a network manager configuring your network dynamically.
 After all, the user might want the desktop to automatically connect to WiFi or Ethernet.
 On my embedded device, however, the network configuration is entirely static and doesn't change;
 there isn't even a DHCP server.
