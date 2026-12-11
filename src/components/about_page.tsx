@@ -130,7 +130,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                     <Link href="https://codeberg.org/christopher-besch">codeberg.org/christopher-besch</Link>,
                 </li>
                 <li>
-                    <Link href="https://github.com/christopher-besch">github.com/christopher-besch</Link>,
+                    <Link href="https://github.com/christopher-besch">github.com/christopher-besch</Link> or
                 </li>
                 <li>
                     <Link href="https://www.linkedin.com/in/christopher-besch">linkedin.com/in/christopher-besch</Link>.
