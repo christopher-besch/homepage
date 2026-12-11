@@ -66,6 +66,7 @@ When things don't update properly, delete the cache.
 - [ ] esweek presentation
 - [ ] link rott detector: check all outbound links
 - [ ] ensure there are no https://chris-besch.com/something links and only /something links
+- [ ] paper
 
 # Nope (or later)
 - [ ] multi size favicon
