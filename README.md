@@ -66,7 +66,6 @@ When things don't update properly, delete the cache.
 - [ ] emoji in provided web font?
 - [ ] esweek presentation
 - [ ] link rott detector: check all outbound links
-- [ ] link to about page on index
 
 # Nope (or later)
 - [ ] multi size favicon

@@ -1,6 +1,6 @@
 import type { Article } from "../articles.js";
 import type { Asset } from "../assets.js";
-import { getResourceLoadPath, getArticleRoute, getTagRoute, loadArticlesPath, loadPhotographyPath, loadProjectsPath, loadTalksPath } from "../paths.js";
+import { getResourceLoadPath, getArticleRoute, getTagRoute, loadArticlesPath, loadPhotographyPath, loadProjectsPath, loadTalksPath, loadAboutPath } from "../paths.js";
 import type { Project } from "../projects.js";
 import type { Talk } from "../talks.js";
 import Button from "./button.js";
@@ -60,11 +60,18 @@ export default function IndexPage(props: IndexPageProps): React.ReactNode {
                             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M840-120v-640H120v320H40v-320q0-33 23.5-56.5T120-840h720q33 0 56.5 23.5T920-760v560q0 33-23.5 56.5T840-120ZM360-400q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47Zm0-80q33 0 56.5-23.5T440-560q0-33-23.5-56.5T360-640q-33 0-56.5 23.5T280-560q0 33 23.5 56.5T360-480ZM40-80v-112q0-34 17.5-62.5T104-298q62-31 126-46.5T360-360q66 0 130 15.5T616-298q29 15 46.5 43.5T680-192v112H40Zm80-80h480v-32q0-11-5.5-20T580-226q-54-27-109-40.5T360-280q-56 0-111 13.5T140-226q-9 5-14.5 14t-5.5 20v32Zm240-400Zm0 400Z" /></svg>
                             <span>Talks</span>
                         </Link>
-                    </div>
-                    <div className="index_page_links index_page_articles_title">
+                        {/*
+                        // Done for some space in-between
+                        </div>
+                        <div className="index_page_links index_page_articles_title">
+                        */}
                         <Link href={loadArticlesPath}>
                             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M280-280h280v-80H280v80Zm0-160h400v-80H280v80Zm0-160h400v-80H280v80Zm-80 480q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z" /></svg>
                             <span>Articles</span>
+                        </Link>
+                        <Link href={loadAboutPath}>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3"><path d="M12,18ZM4,20V17.2q0-0.85 0.44-1.56q0.44-0.71 1.16-1.09q1.55-0.78 3.15-1.16T12,13q0.1,0 0.18,0t0.18,0q-0.28,0.45-0.41,0.96Q11.8,14.48 11.8,15q-1.35,0.03-2.69,0.36T6.5,16.35Q6.28,16.48 6.14,16.7Q6,16.93 6,17.2V18h7.08l2,2H4Zm5.18-9.18Q8,9.65 8,8T9.18,5.18T12,4t2.83,1.18T16,8t-1.17,2.82T12,12T9.18,10.83Zm4.24-1.41Q14,8.82 14,8T13.41,6.59T12,6T10.59,6.59Q10,7.18 10,8t0.59,1.41T12,10t1.41-0.59ZM12,8Zm5.9,12l-3.5-3.5q-0.32-0.32-0.46-0.7q-0.14-0.38-0.14-0.75q0-0.8 0.57-1.42T15.85,13q0.7,0 1.1,0.32T17.9,14.2q0.5-0.5 0.91-0.85Q19.23,13 19.95,13q0.92,0 1.49,0.64T22,15.08q0,0.38-0.15,0.75T21.4,16.5L17.9,20Z" /></svg>
+                            <span>About</span>
                         </Link>
                     </div>
                     <div className="index_page_links index_page_tags">
