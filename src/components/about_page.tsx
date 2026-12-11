@@ -76,7 +76,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
             <p className="about_page_left">
                 That's why I like autonomous, real-time, embedded systems in critical applications so much.
                 As people, we think very hard about what exactly it is we want.
-                And then we realize exactly what we want using computers.
+                And then we realize what we want using computers.
                 To me, an embedded system is our understanding of a problem, condensed into a tiny, physical thing.
                 It doesn't just make the problem go away but enables us to build on top of it.
             </p>
