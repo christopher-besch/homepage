@@ -4,7 +4,7 @@
         <title>Chris' Homepage</title>
         <link>https://chris-besch.com/</link>
         <description>Christopher Besch's Homepage about Software, Articles and Photography</description>
-        <lastBuildDate>Sun, 06 Dec 2026 22:39:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 07:30:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -103,15 +103,6 @@ Also, it has been a lot of fun!]]></description>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/3c928b923027b7ebfd5a269d3fc2051e_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[WireGuard for Saints Row: The Third]]></title>
-            <link>https://chris-besch.com/articles/saints_row_3_wireguard</link>
-            <guid isPermaLink="false">/articles/saints_row_3_wireguard</guid>
-            <pubDate>Sun, 28 Jun 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Great games come with LAN co-op. Even greater games allow you to directly enter the game lobby's IP address. Saints Row: The Third doesn't and relies on UDP broadcasts, instead. And because WireGuard doesn't transmit UDP broadcasts, you cannot immediately play this game over a WireGuard VPN. In this article, however, I explain how a simple Python script relays UDP broadcasts into the tunnel and makes this game work.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/304de6cb11990d6e7fc04be0d07d40ba_800_400.webp"/>
-        </item>
-        <item>
             <title><![CDATA[Automatic Firmware Generation for Spaceflight Hardware based on Schematics]]></title>
             <link>https://chris-besch.com/articles/automating_firmware_generation_from_schematics.pdf</link>
             <guid isPermaLink="false">/articles/automating_firmware_generation_from_schematics.pdf</guid>
@@ -119,6 +110,15 @@ Also, it has been a lot of fun!]]></description>
             <description><![CDATA[The interaction between hardware design and firmware implementation requires strict consistency in embedded systems. Firmware must exactly match the schematic-level component configuration and connectivity. In current workflows, this consistency is largely ensured through manual inspection and extensive testing. In this work, we introduce a schematics-aware approach to automate firmware generation. We propose the Group Netlist, a design- and PCB tool-agnostic abstraction of hardware. Using a reference implementation, we demonstrate our proposal for the open-source PCB design suite KiCad. As added benefit our approach serves for hardware verification purposes that we demonstrate through a fault-injection analysis. Considering relevant cases, our tool detects 75% of otherwise undetected injected faults and requires negligible overhead (less than 0.2% codebase addition and on average a 4.8% runtime increase). Lastly, we verify our tooling by successfully using it in the development workflow of an embedded satellite module.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/0e261f1560a137580dbd2ad0fbd36b9d_800_400.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[WireGuard for Saints Row: The Third]]></title>
+            <link>https://chris-besch.com/articles/saints_row_3_wireguard</link>
+            <guid isPermaLink="false">/articles/saints_row_3_wireguard</guid>
+            <pubDate>Sun, 28 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Great games come with LAN co-op. Even greater games allow you to directly enter the game lobby's IP address. Saints Row: The Third doesn't and relies on UDP broadcasts, instead. And because WireGuard doesn't transmit UDP broadcasts, you cannot immediately play this game over a WireGuard VPN. In this article, however, I explain how a simple Python script relays UDP broadcasts into the tunnel and makes this game work.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/304de6cb11990d6e7fc04be0d07d40ba_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[Forgejo Actions Notification Development]]></title>
@@ -242,16 +242,6 @@ Its programmatic approach provides the precision technical concepts require, whi
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/e5fdc90ab34ba9a541ab0d11b75e02de_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[Guided Missiles in Minecraft]]></title>
-            <link>https://chris-besch.com/articles/mc_missile</link>
-            <guid isPermaLink="false">/articles/mc_missile</guid>
-            <pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[I'm having a stab at designing an enitity seeking missile in Minecraft with the mc_missile mod.
-Or: How I blew up my brother.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/e504095a9b565988179fa2df918ae18c_800_400.webp"/>
-        </item>
-        <item>
             <title><![CDATA[Docker: Breathing Life into Decades old Fortran]]></title>
             <link>https://chris-besch.com/articles/ctemsoft</link>
             <guid isPermaLink="false">/articles/ctemsoft</guid>
@@ -271,13 +261,26 @@ Now you get to see Fig.3.5. from "Introduction to Conventional Transmission Elec
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/5c491b010e8b22c6ffd20605f69d322f_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[Installing Gentoo To My Liking]]></title>
-            <link>https://chris-besch.com/articles/installing_gentoo</link>
-            <guid isPermaLink="false">/articles/installing_gentoo</guid>
-            <pubDate>Tue, 26 Apr 2022 00:00:00 GMT</pubDate>
-            <description><![CDATA[Gentoo is a Linux distribution that offers as many options as possible. This article leads you through the decisions I took to end up with a system that best suits my needs.]]></description>
+            <title><![CDATA[Guided Missiles in Minecraft]]></title>
+            <link>https://chris-besch.com/articles/mc_missile</link>
+            <guid isPermaLink="false">/articles/mc_missile</guid>
+            <pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[I'm having a stab at designing an enitity seeking missile in Minecraft with the mc_missile mod.
+Or: How I blew up my brother.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/dd509c81379268c048ef45318173ad70_800_400.webp"/>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/e504095a9b565988179fa2df918ae18c_800_400.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Automatic Firmware Generation for Spaceflight Hardware based on Schematics]]></title>
+            <link>https://chris-besch.com/articles/kicad_firmware_generation.pdf</link>
+            <guid isPermaLink="false">/articles/kicad_firmware_generation.pdf</guid>
+            <pubDate>Mon, 16 Feb 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Any satellite's Power Conditioning and Distribution Unit (PCDU) fulfills the same purpose, providing the subsystems with electrical power. However, because each satellite has a unique set of subsystems, differing PCDUs must realize differing power distributions. How do you efficiently develop firmware for such similar hardware?
+One approach is to group components and their PCB layout into a snippet, e.g., an Analog to Digital Converter (ADC) with supportive components. Each PCDU can reuse the same snippets arranged differently to create different power distributions. While this drastically speeds up the hardware design process, previous works failed at translating this speedup to the firmware development process.
+We propose the Group Netlist, a novel representation of the logical functions of hardware. This machine-readable file format enables automatic firmware generation while remaining agnostic to both programming-language and schematics editor. The electrical engineer annotates the schematics to produce not just the PCB layout but also the Group Netlist.
+Contrary to initial expectations, we show that the Group Netlist has uses beyond firmware generation. This includes but is not limited to harness specification and snippet based design analysis. We provide the reference implementation kicad_firmware_generation as a ready-to-use product for different projects even outside space-exploration.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/0169e84fd832065b026f89151e46a407_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[The History of Forgejo's Pub-Sub Pattern]]></title>
@@ -287,6 +290,15 @@ Now you get to see Fig.3.5. from "Introduction to Conventional Transmission Elec
             <description><![CDATA[I created a tool to visualize Forgejo's Pub-Sub pattern. Why not run that tool on all 24 thousand commits in Forgejo's history? What could possibly go wrong?]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/a7f291280fadb4822ddaf7ed36c95bf8_800_400.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Installing Gentoo To My Liking]]></title>
+            <link>https://chris-besch.com/articles/installing_gentoo</link>
+            <guid isPermaLink="false">/articles/installing_gentoo</guid>
+            <pubDate>Tue, 26 Apr 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[Gentoo is a Linux distribution that offers as many options as possible. This article leads you through the decisions I took to end up with a system that best suits my needs.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/dd509c81379268c048ef45318173ad70_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[The Bitter Feeling of Technical Compromises]]></title>
@@ -306,18 +318,6 @@ Sometimes you really don't have to worry as much and trust your previous, carefu
             <description><![CDATA[Install Debian on a device with a broken NVRAM.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/5c5afcd8efd6183c56c8c807a694a48f_800_400.webp"/>
-        </item>
-        <item>
-            <title><![CDATA[Automatic Firmware Generation for Spaceflight Hardware based on Schematics]]></title>
-            <link>https://chris-besch.com/articles/kicad_firmware_generation.pdf</link>
-            <guid isPermaLink="false">/articles/kicad_firmware_generation.pdf</guid>
-            <pubDate>Mon, 16 Feb 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Any satellite's Power Conditioning and Distribution Unit (PCDU) fulfills the same purpose, providing the subsystems with electrical power. However, because each satellite has a unique set of subsystems, differing PCDUs must realize differing power distributions. How do you efficiently develop firmware for such similar hardware?
-One approach is to group components and their PCB layout into a snippet, e.g., an Analog to Digital Converter (ADC) with supportive components. Each PCDU can reuse the same snippets arranged differently to create different power distributions. While this drastically speeds up the hardware design process, previous works failed at translating this speedup to the firmware development process.
-We propose the Group Netlist, a novel representation of the logical functions of hardware. This machine-readable file format enables automatic firmware generation while remaining agnostic to both programming-language and schematics editor. The electrical engineer annotates the schematics to produce not just the PCB layout but also the Group Netlist.
-Contrary to initial expectations, we show that the Group Netlist has uses beyond firmware generation. This includes but is not limited to harness specification and snippet based design analysis. We provide the reference implementation kicad_firmware_generation as a ready-to-use product for different projects even outside space-exploration.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/0169e84fd832065b026f89151e46a407_800_400.webp"/>
         </item>
     </channel>
 </rss>

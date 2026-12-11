@@ -30,7 +30,7 @@ Therefore, these daemons are handled by <em>systemd units</em>.
 While, I could just disable all the units I don&#x27;t want, it&#x27;d be cleaner to not have these programs in the first place.<br/>
 And there are other reasons against Raspberry Pi OS:</p>
 <ul>
-<li>Firstly, because of the real-time requirements, I want to use PREEMPT_RT, which I&#x27;ve already explained in my <a href="https://chris-besch.com/articles/riscv_rt" target="_blank" rel="noopener">Real-Time Linux on RISC-V article</a>.
+<li>Firstly, because of the real-time requirements, I want to use PREEMPT_RT, which I&#x27;ve already explained in my <a href="/articles/riscv_rt" target="_self">Real-Time Linux on RISC-V article</a>.
 This requires a custom kernel and I don&#x27;t want to install a kernel on the device at runtime.</li>
 <li>Secondly, Raspberry Pi OS uses cloud-init to perform configuration, e.g., username, password and WiFi setup.
 Those are the configurations you requested with the <a href="https://www.raspberrypi.com/software" target="_blank" rel="noopener">rpi-imager</a>.
@@ -82,7 +82,7 @@ This let me exclude <a href="https://raspberrypi.github.io/rpi-image-gen/layer/s
 This leaves a pretty bare-bone image.
 Additionally, I added custom layers for all the things I need, as described below.</p>
 <h3 id="static-network-setup"><a class="markdown_heading_a" href="#static-network-setup" target="_self"><svg aria-hidden="true" focusable="false" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Static Network Setup</h3>
-<p>As my <a href="https://chris-besch.com/articles/linux_networking" target="_blank" rel="noopener">Userspace&#x27;s Role in Linux Networking article</a> explains, on desktop Linux you have a network manager configuring your network dynamically.
+<p>As my <a href="/articles/linux_networking" target="_self">Userspace&#x27;s Role in Linux Networking article</a> explains, on desktop Linux you have a network manager configuring your network dynamically.
 After all, the user might want the desktop to automatically connect to WiFi or Ethernet.
 On my embedded device, however, the network configuration is entirely static and doesn&#x27;t change;
 there isn&#x27;t even a DHCP server.
