@@ -28,7 +28,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
             <p className="about_page_left">
                 Welcome to my place on the web!<br />
                 I'm Christopher Besch, Chris.
-                Currently I engineer avionics at the German Aerospace Centre (DLR) Institute of Space Systems.
+                Currently, I engineer avionics at the German Aerospace Centre (DLR) Institute of Space Systems.
                 Before, I worked in DevOps at IBM.
                 Besides my job I'm pursuing a Master's degree in Informatics at the Karlsruhe Institute of Technology and am associated with research at the Chair for Embedded Systems.
             </p>
