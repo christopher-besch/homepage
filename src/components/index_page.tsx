@@ -90,7 +90,7 @@ export default function IndexPage(props: IndexPageProps): React.ReactNode {
             <div className="index_page_publications markdown_body">
                 <ol>
                     <li>
-                        Christopher Besch, Janis S. Häseker, Hassan Nassar, Norbert Tóth, Jörg Henkel<br />
+                        <em>Christopher Besch, Janis S. Häseker, Hassan Nassar, Norbert Tóth, Jörg Henkel</em><br />
                         <b>Automating Firmware Generation from Schematics for Microcontroller based Designs</b><br />
                         In IEEE Embedded Systems Letters (ESWEEK 2026 Special Issue), Oct 2026.<br />
                         <Link href="https://doi.org/10.1109/les.2026.3728037">doi</Link>
