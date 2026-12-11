@@ -1,4 +1,4 @@
-import { getResourceLoadPath } from "../paths.js";
+import { getArticleRoute, getResourceLoadPath, loadPhotographyPath, getTagRoute, loadArticlesPath } from "../paths.js";
 import Layout from "./layout.js";
 import Link from "./link.js";
 import Title from "./title.js";
@@ -51,7 +51,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                     Articles, talks, discussions are all versions of that.
                     Software code meant to be read by other people, as good code should be, belongs on this list, too.
                     I deeply believe in open exchange to build higher.
-                    I believe in <Link href="/articles/open_source/">Open-Source</Link>.
+                    I believe in <Link href={getArticleRoute("open_source")}>Open-Source</Link>.
                 </li>
                 <li>
                     I enjoy discussing what we actually <i>want</i>; e.g., is what the customer asked for really what she wants?
@@ -90,14 +90,14 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 What's more about me?
                 There's something about writing that really fixates me!
                 I always jump at every opportunity to <i>write</i>.
-                My homepage is quite the outlet in the form of <Link href="/articles/">articles</Link>.<br />
+                My homepage is quite the outlet in the form of <Link href={loadArticlesPath}>articles</Link>.<br />
                 And then, of course, there's photography!
                 I happen to work an office job.
                 Sometimes I'm in a clean-room, but I still stare at the same screen, day in, day out.
                 Therefore, the kind of photography I do gets me elsewhere, forces me outside and lets me keep something from every hike.
-                Of course, I <Link href="/tag/photography/">write on photography</Link> and have a <Link href="/photography/">portfolio</Link> for you to explore.<br />
-                Another hobby of mine is amateur radio, my love for which I've <Link href="/articles/ham_radio/">described elsewhere</Link> already.<br />
-                Lastly, I do appreciate good computer games, which I also <Link href="/tag/gaming/">write about</Link>.<br />
+                Of course, I <Link href={getTagRoute("photography")}>write on photography</Link> and have a <Link href={loadPhotographyPath}>portfolio</Link> for you to explore.<br />
+                Another hobby of mine is amateur radio, my love for which I've <Link href={getArticleRoute("ham_radio")}>described elsewhere</Link> already.<br />
+                Lastly, I do appreciate good computer games, which I also <Link href={getTagRoute("gaming")}>write about</Link>.<br />
                 And of course, there's a lot of love for my Significant Other, too.
             </p>
 
@@ -115,7 +115,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                     (PGP: <Link href={"/pgp_pub_key.asc"}><em>9393 2AD1 1DCC 2CCB 4852 AE70 D610 18FF A38E 5AFA</em></Link>),
                 </li>
                 <li>
-                    amateur radio callsign <Link href="/articles/ham_radio/">DC8RIS</Link>,
+                    amateur radio callsign <Link href={getArticleRoute("ham_radio")}>DC8RIS</Link>,
                 </li>
                 <li>
                     <Link href="https://orcid.org/0009-0009-5251-4269">
