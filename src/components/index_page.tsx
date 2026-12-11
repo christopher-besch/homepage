@@ -34,7 +34,7 @@ export default function IndexPage(props: IndexPageProps): React.ReactNode {
         <Layout
             route={props.route}
             title="Chris' Homepage"
-            styleSheets={["always.css", "default.css"]}
+            styleSheets={["always.css", "default.css", "article.css"]}
             heroImage={{
                 inputPath: getResourceLoadPath("index_hero.jpg"),
                 objectFitHorizontal: 65,
@@ -79,6 +79,28 @@ export default function IndexPage(props: IndexPageProps): React.ReactNode {
                 </div>,
             }}>
 
+            <Title isHero={false} title="Reviewed Publications" />
+            <div className="index_page_publications markdown_body">
+                <ol>
+                    <li>
+                        Christopher Besch, Janis S. Häseker, Hassan Nassar, Norbert Tóth, Jörg Henkel<br />
+                        <b>Automating Firmware Generation from Schematics for Microcontroller based Designs</b><br />
+                        In IEEE Embedded Systems Letters (ESWEEK 2026 Special Issue), Oct 2026.<br />
+                        <Link href="https://doi.org/10.1109/les.2026.3728037">doi</Link>
+                        {" | "}
+                        <Link href="/articles/automating_firmware_generation_from_schematics.pdf">preprint pdf</Link>
+                        {" | "}
+                        <Link href="https://present.chris-besch.com/2026_08_16_kicad_firmware_generation/kicad_firmware_generation_3_min_recording.mp4">video</Link>
+                        {" | "}
+                        <Link href="https://present.chris-besch.com/2026_10_07_kicad_firmware_generation/">slides</Link>
+                        {" | "}
+                        <Link href="https://present.chris-besch.com/2026_10_07_kicad_firmware_generation/poster.pdf">poster</Link>
+                        {" | "}
+                        <Link href="/bibtex.bib">bibtex</Link>
+                    </li>
+                </ol>
+            </div>
+
             <Title isHero={false} title="Articles" />
             <CardsList cards={articlesToShow} />
             <Button href={loadArticlesPath} text="All Articles" />
@@ -87,13 +109,13 @@ export default function IndexPage(props: IndexPageProps): React.ReactNode {
             <PhotosList assets={portfolioToShow} />
             <Button href={loadPhotographyPath} text="All Photos" />
 
-            <Title isHero={false} title="Software Projects" />
-            <CardsList cards={projectsToShow} />
-            <Button href={loadProjectsPath} text="All Software Projects" />
-
             <Title isHero={false} title="Talks" />
             <CardsList cards={talksToShow} />
             <Button href={loadTalksPath} text="All Talks" />
+
+            <Title isHero={false} title="Software Projects" />
+            <CardsList cards={projectsToShow} />
+            <Button href={loadProjectsPath} text="All Software Projects" />
         </Layout>
     );
 }

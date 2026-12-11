@@ -1,5 +1,5 @@
 ---
-title: "Automatic Firmware Generation for Spaceflight Hardware based on Schematics"
+title: "Automating Firmware Generation from Schematics for Microcontroller based Designs"
 description: "
 The interaction between hardware design and firmware implementation requires strict consistency in embedded systems.
 Firmware must exactly match the schematic-level component configuration and connectivity.

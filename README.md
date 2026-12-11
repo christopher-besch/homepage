@@ -55,18 +55,18 @@ When things don't update properly, delete the cache.
 
 # ToDo
 - [ ] update bookmarks
-- [ ] add list of publications, maybe science page or above articles
+- [ ] pretty card after each article/photo with react, link to rss, tags
+- [ ] photography rss feed
 - [ ] add reference to RSS feed after each article; RSS article
 - [ ] pretty rss icon in footer
 - [ ] add Raspberry pi docs:
     - https://github.com/raspberrypi/documentation/commit/b7b58eabc57d55551cd9bb224ebf9bc9c3f79370
     - https://github.com/raspberrypi/documentation/commit/e1cef2e2b27ae8a46479e349cbda402023478cb6
 - [ ] casio project
-- [ ] emoji in font?
+- [ ] emoji in provided web font?
 - [ ] esweek presentation
 - [ ] link rott detector: check all outbound links
-- [ ] ensure there are no https://chris-besch.com/something links and only /something links
-- [ ] paper
+- [ ] link to about page on index
 
 # Nope (or later)
 - [ ] multi size favicon
