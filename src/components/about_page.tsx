@@ -28,9 +28,9 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
             <p className="about_page_left">
                 Welcome to my place on the web!<br />
                 I'm Christopher Besch, Chris.
-                Besides expressing myself on this website I engineer avionics at the German Aerospace Centre (DLR) Institute of Space Systems.
+                Currently I engineer avionics at the German Aerospace Centre (DLR) Institute of Space Systems.
                 Before, I worked in DevOps at IBM.
-                Besides my job I'm pursuing a Masters degree in Informatics at the Karlsruhe Institute of Technology and am associated with research at the Chair for Embedded Systems.
+                Besides my job I'm pursuing a Master's degree in Informatics at the Karlsruhe Institute of Technology and am associated with research at the Chair for Embedded Systems.
             </p>
 
             <hr />
@@ -39,16 +39,15 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
             <hr />
 
             <p className="about_page_left">
-                Give me a chance at generally relaying what I enjoy working on:
+                Let me put into words what I generally enjoy working on:
             </p>
             <ol className="about_page_left">
                 <li>
-                    I enjoy reasoning about real-world topics; condensing something complex into a very small comprehensible <i>thing</i> and drawing conclusions, explanations.
+                    I enjoy reasoning about real-world topics; condensing something complex into a very small comprehensible <i>thing</i> and drawing conclusions, explanations, opinions...
                     I cherish these small, understandable, <i>understood</i>, logical things.
-                    I cherish short, concise, simple software source code that you can quickly reason about.
                 </li>
                 <li>
-                    I enjoy packaging these <i>things</i> and transfering them to other people.
+                    Afterwards I enjoy packaging these <i>things</i> and transferring them to other people.
                     Articles, talks, discussions are all versions of that.
                     Software code meant to be read by other people, as good code should be, belongs on this list, too.
                     I deeply believe in open exchange to build higher.
@@ -56,7 +55,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 </li>
                 <li>
                     I enjoy discussing what we actually <i>want</i>; e.g., is what the customer asked for really what she wants?
-                    There's something to receiving a complex request, discussing what is really needed and then solving it with existing technology and maybe a novel configuration.
+                    There's something to discussing a complex request and solving what is really needed with already existing technology.
                 </li>
                 <li>
                     I have a knack for focusing on the worst case; e.g, what is the worst case execution time and do we trust the suppliers?
@@ -77,7 +76,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
             <p className="about_page_left">
                 That's why I like autonomous, real-time, embedded systems in critical applications so much.
                 As people, we think very hard about what exactly it is we want.
-                And then we realize axactly what we want using computers.
+                And then we realize exactly what we want using computers.
                 To me, an embedded system is our understanding of a problem, condensed into a tiny, physical thing.
                 It doesn't just make the problem go away but enables us to build on top of it.
             </p>
@@ -94,12 +93,11 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                 My homepage is quite the outlet in the form of <Link href="/articles/">articles</Link>.<br />
                 And then, of course, there's photography!
                 I happen to work an office job.
-                Sometimes I'm in a clean-room but I still stare at the same screen, day in, day out.
+                Sometimes I'm in a clean-room, but I still stare at the same screen, day in, day out.
                 Therefore, the kind of photography I do gets me elsewhere, forces me outside and lets me keep something from every hike.
                 Of course, I <Link href="/tag/photography/">write on photography</Link> and have a <Link href="/photography/">portfolio</Link> for you to explore.<br />
                 Another hobby of mine is amateur radio, my love for which I've <Link href="/articles/ham_radio/">described elsewhere</Link> already.<br />
-                Lastly, I do appreciate good computer games.
-                I <Link href="/tag/gaming/">write about those</Link>, too.<br />
+                Lastly, I do appreciate good computer games, which I also <Link href="/tag/gaming/">write about</Link>.<br />
                 And of course, there's a lot of love for my Significant Other, too.
             </p>
 
@@ -117,7 +115,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                     (PGP: <Link href={"/pgp_pub_key.asc"}><em>9393 2AD1 1DCC 2CCB 4852 AE70 D610 18FF A38E 5AFA</em></Link>),
                 </li>
                 <li>
-                    <Link href="/articles/ham_radio/">DC8RIS</Link>,
+                    amateur radio callsign <Link href="/articles/ham_radio/">DC8RIS</Link>,
                 </li>
                 <li>
                     <Link href="https://orcid.org/0009-0009-5251-4269">
@@ -126,7 +124,7 @@ export default function AboutPage(props: AboutPageProps): React.ReactNode {
                             src="/orcid_16x16.png"
                             alt="ORCID iD icon" />
                         orcid.org/0009-0009-5251-4269
-                    </Link> or
+                    </Link>,
                 </li>
                 <li>
                     <Link href="https://codeberg.org/christopher-besch">codeberg.org/christopher-besch</Link>,
