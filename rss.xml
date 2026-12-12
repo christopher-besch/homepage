@@ -4,7 +4,7 @@
         <title>Chris' Homepage</title>
         <link>https://chris-besch.com/</link>
         <description>Christopher Besch's Homepage about Software, Articles and Photography</description>
-        <lastBuildDate>Sat, 12 Dec 2026 13:37:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 22:38:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -76,13 +76,13 @@ Also, it has been a lot of fun!]]></description>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/a26b14d67a4aa15f4bd06b01fff6bade_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[DC8RIS: Chris on the Air]]></title>
-            <link>https://chris-besch.com/articles/ham_radio</link>
-            <guid isPermaLink="false">/articles/ham_radio</guid>
-            <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[I'm doing amateur radio now.]]></description>
+            <title><![CDATA[Automating Firmware Generation from Schematics for Microcontroller based Designs]]></title>
+            <link>https://chris-besch.com/articles/automating_firmware_generation_from_schematics.pdf</link>
+            <guid isPermaLink="false">/articles/automating_firmware_generation_from_schematics.pdf</guid>
+            <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The interaction between hardware design and firmware implementation requires strict consistency in embedded systems. Firmware must exactly match the schematic-level component configuration and connectivity. In current workflows, this consistency is largely ensured through manual inspection and extensive testing. In this work, we introduce a schematics-aware approach to automate firmware generation. We propose the Group Netlist, a design- and PCB tool-agnostic abstraction of hardware. Using a reference implementation, we demonstrate our proposal for the open-source PCB design suite KiCad. As added benefit our approach serves for hardware verification purposes that we demonstrate through a fault-injection analysis. Considering relevant cases, our tool detects 75% of otherwise undetected injected faults and requires negligible overhead (less than 0.2% codebase addition and on average a 4.8% runtime increase). Lastly, we verify our tooling by successfully using it in the development workflow of an embedded satellite module.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/92d0e545de7f143be85f91685e7a4be6_800_400.webp"/>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/0e261f1560a137580dbd2ad0fbd36b9d_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[Slay the Daemons on Embedded]]></title>
@@ -94,6 +94,15 @@ Also, it has been a lot of fun!]]></description>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/07056f4273aded3bc17e7cef13eb8978_800_400.webp"/>
         </item>
         <item>
+            <title><![CDATA[DC8RIS: Chris on the Air]]></title>
+            <link>https://chris-besch.com/articles/ham_radio</link>
+            <guid isPermaLink="false">/articles/ham_radio</guid>
+            <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[I'm doing amateur radio now.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/92d0e545de7f143be85f91685e7a4be6_800_400.webp"/>
+        </item>
+        <item>
             <title><![CDATA[Do-it-all Umami Tofu Recipe]]></title>
             <link>https://chris-besch.com/articles/umami_tofu</link>
             <guid isPermaLink="false">/articles/umami_tofu</guid>
@@ -101,15 +110,6 @@ Also, it has been a lot of fun!]]></description>
             <description><![CDATA[A very quick and simple but also delicious tofu marinade for all kinds of dishes.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/3c928b923027b7ebfd5a269d3fc2051e_800_400.webp"/>
-        </item>
-        <item>
-            <title><![CDATA[Automating Firmware Generation from Schematics for Microcontroller based Designs]]></title>
-            <link>https://chris-besch.com/articles/automating_firmware_generation_from_schematics.pdf</link>
-            <guid isPermaLink="false">/articles/automating_firmware_generation_from_schematics.pdf</guid>
-            <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The interaction between hardware design and firmware implementation requires strict consistency in embedded systems. Firmware must exactly match the schematic-level component configuration and connectivity. In current workflows, this consistency is largely ensured through manual inspection and extensive testing. In this work, we introduce a schematics-aware approach to automate firmware generation. We propose the Group Netlist, a design- and PCB tool-agnostic abstraction of hardware. Using a reference implementation, we demonstrate our proposal for the open-source PCB design suite KiCad. As added benefit our approach serves for hardware verification purposes that we demonstrate through a fault-injection analysis. Considering relevant cases, our tool detects 75% of otherwise undetected injected faults and requires negligible overhead (less than 0.2% codebase addition and on average a 4.8% runtime increase). Lastly, we verify our tooling by successfully using it in the development workflow of an embedded satellite module.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/0e261f1560a137580dbd2ad0fbd36b9d_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[WireGuard for Saints Row: The Third]]></title>
@@ -128,15 +128,6 @@ Also, it has been a lot of fun!]]></description>
             <description><![CDATA[Some stories of how I work on Forgejo. How is a Go project structured? What's the point of Forgejo's layered architecture and what's that pub-sub pattern? Additionally, I exhaustively explain how to setup a development environment for Forgejo.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/75e7dd6865f7b8d52489a1f1368ebbef_800_400.webp"/>
-        </item>
-        <item>
-            <title><![CDATA[Real-Time Application Development on Linux with PREEMPT RT]]></title>
-            <link>https://chris-besch.com/articles/rt_on_linux.pdf</link>
-            <guid isPermaLink="false">/articles/rt_on_linux.pdf</guid>
-            <pubDate>Mon, 29 Sep 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[While Linux is optimized for throughput and efficiency, real-time applications require bounded worst case latencies. However, with the merging of PREEMPT RT, mainline Linux converts to a real-time operating system (RTOS). Through presenting the application developer’s perspective and the changes PREEMPT RT introduces to the kernel, we review Linux’ real-time capabilities. Additionally, we investigate dynamic worst case execution time (WCET) analysis using a StarFive VisionFive 2 as a case study. Finally, we compare Linux to other RTOSes and argue that the lack of static WCET analysis is Linux’ main drawback for real-time applications.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/90aa1c30ead3a00608bd83478b9f3b84_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[How my GitHub Pages got Hacked]]></title>
@@ -164,6 +155,15 @@ Also, it has been a lot of fun!]]></description>
             <description><![CDATA[What's the reason for a watchdog taking 23 times as long to reset the device? It turns out the Flash Option Bytes are. And a mass erase doesn't reset those.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/9102595ce082c0f186eae0f0ad39d546_800_400.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[Real-Time Application Development on Linux with PREEMPT RT]]></title>
+            <link>https://chris-besch.com/articles/rt_on_linux.pdf</link>
+            <guid isPermaLink="false">/articles/rt_on_linux.pdf</guid>
+            <pubDate>Mon, 29 Sep 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[While Linux is optimized for throughput and efficiency, real-time applications require bounded worst case latencies. However, with the merging of PREEMPT RT, mainline Linux converts to a real-time operating system (RTOS). Through presenting the application developer’s perspective and the changes PREEMPT RT introduces to the kernel, we review Linux’ real-time capabilities. Additionally, we investigate dynamic worst case execution time (WCET) analysis using a StarFive VisionFive 2 as a case study. Finally, we compare Linux to other RTOSes and argue that the lack of static WCET analysis is Linux’ main drawback for real-time applications.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/90aa1c30ead3a00608bd83478b9f3b84_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[Real-Time Linux on RISC-V]]></title>
@@ -224,15 +224,6 @@ Its programmatic approach provides the precision technical concepts require, whi
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/ec9e9265791849f80f7f7e1d76995206_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[The Photographer and her Camera]]></title>
-            <link>https://chris-besch.com/articles/the_photographer_and_her_camera</link>
-            <guid isPermaLink="false">/articles/the_photographer_and_her_camera</guid>
-            <pubDate>Sat, 22 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[I bought a new, bigger camera and want to be independent of it.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/54a145d113acd5aed9dd5a5e3e9ff082_800_400.webp"/>
-        </item>
-        <item>
             <title><![CDATA[Why I love Open-Source]]></title>
             <link>https://chris-besch.com/articles/open_source</link>
             <guid isPermaLink="false">/articles/open_source</guid>
@@ -240,6 +231,15 @@ Its programmatic approach provides the precision technical concepts require, whi
             <description><![CDATA[We all live in a world of immensely complex technology. The concept of Open-Source might seem radical at first but it's indispensable in our world. Regardless if you are a user, developer or simply interested in a healthy society, you benefit from Open-Source and we should fight for every bit of it. Open-Source is a quality mark, a form of democracy and ownership, capitalism at its best and thus the response to this world, a world in which software exists. This article gets to that conclusion without requiring any prior technical knowledge.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/e5fdc90ab34ba9a541ab0d11b75e02de_800_400.webp"/>
+        </item>
+        <item>
+            <title><![CDATA[The Photographer and her Camera]]></title>
+            <link>https://chris-besch.com/articles/the_photographer_and_her_camera</link>
+            <guid isPermaLink="false">/articles/the_photographer_and_her_camera</guid>
+            <pubDate>Sat, 22 Nov 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[I bought a new, bigger camera and want to be independent of it.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/54a145d113acd5aed9dd5a5e3e9ff082_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[Docker: Breathing Life into Decades old Fortran]]></title>
@@ -252,6 +252,16 @@ Now you get to see Fig.3.5. from "Introduction to Conventional Transmission Elec
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/c5fde5a326c6a0b5e07c470ffda1eb59_800_400.webp"/>
         </item>
         <item>
+            <title><![CDATA[The Bitter Feeling of Technical Compromises]]></title>
+            <link>https://chris-besch.com/articles/technical_compromises</link>
+            <guid isPermaLink="false">/articles/technical_compromises</guid>
+            <pubDate>Thu, 25 Sep 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[My very personal troubles dealing with compromises, explained at an example of docker_cron with Renovate.
+Sometimes you really don't have to worry as much and trust your previous, careful considerations.]]></description>
+            <author>mail@chris-besch.com (Christopher Besch)</author>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/3548ef292f5ade7df6bc737602d59bd8_800_400.webp"/>
+        </item>
+        <item>
             <title><![CDATA[Bodging MP3 Names in Bash]]></title>
             <link>https://chris-besch.com/articles/bash_cmds/mp3_tag</link>
             <guid isPermaLink="false">/articles/bash_cmds/mp3_tag</guid>
@@ -261,14 +271,13 @@ Now you get to see Fig.3.5. from "Introduction to Conventional Transmission Elec
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/5c491b010e8b22c6ffd20605f69d322f_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[Guided Missiles in Minecraft]]></title>
-            <link>https://chris-besch.com/articles/mc_missile</link>
-            <guid isPermaLink="false">/articles/mc_missile</guid>
-            <pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[I'm having a stab at designing an enitity seeking missile in Minecraft with the mc_missile mod.
-Or: How I blew up my brother.]]></description>
+            <title><![CDATA[Installing Gentoo To My Liking]]></title>
+            <link>https://chris-besch.com/articles/installing_gentoo</link>
+            <guid isPermaLink="false">/articles/installing_gentoo</guid>
+            <pubDate>Tue, 26 Apr 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[Gentoo is a Linux distribution that offers as many options as possible. This article leads you through the decisions I took to end up with a system that best suits my needs.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/e504095a9b565988179fa2df918ae18c_800_400.webp"/>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/dd509c81379268c048ef45318173ad70_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[The History of Forgejo's Pub-Sub Pattern]]></title>
@@ -278,15 +287,6 @@ Or: How I blew up my brother.]]></description>
             <description><![CDATA[I created a tool to visualize Forgejo's Pub-Sub pattern. Why not run that tool on all 24 thousand commits in Forgejo's history? What could possibly go wrong?]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/a7f291280fadb4822ddaf7ed36c95bf8_800_400.webp"/>
-        </item>
-        <item>
-            <title><![CDATA[grub-install --removable for buggy UEFI]]></title>
-            <link>https://chris-besch.com/articles/grub_install_removable</link>
-            <guid isPermaLink="false">/articles/grub_install_removable</guid>
-            <pubDate>Fri, 08 Nov 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[Install Debian on a device with a broken NVRAM.]]></description>
-            <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/5c5afcd8efd6183c56c8c807a694a48f_800_400.webp"/>
         </item>
         <item>
             <title><![CDATA[Automatic Firmware Generation for Spaceflight Hardware based on Schematics]]></title>
@@ -301,23 +301,23 @@ Contrary to initial expectations, we show that the Group Netlist has uses beyond
             <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/0169e84fd832065b026f89151e46a407_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[Installing Gentoo To My Liking]]></title>
-            <link>https://chris-besch.com/articles/installing_gentoo</link>
-            <guid isPermaLink="false">/articles/installing_gentoo</guid>
-            <pubDate>Tue, 26 Apr 2022 00:00:00 GMT</pubDate>
-            <description><![CDATA[Gentoo is a Linux distribution that offers as many options as possible. This article leads you through the decisions I took to end up with a system that best suits my needs.]]></description>
+            <title><![CDATA[Guided Missiles in Minecraft]]></title>
+            <link>https://chris-besch.com/articles/mc_missile</link>
+            <guid isPermaLink="false">/articles/mc_missile</guid>
+            <pubDate>Fri, 06 Jun 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[I'm having a stab at designing an enitity seeking missile in Minecraft with the mc_missile mod.
+Or: How I blew up my brother.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/dd509c81379268c048ef45318173ad70_800_400.webp"/>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/e504095a9b565988179fa2df918ae18c_800_400.webp"/>
         </item>
         <item>
-            <title><![CDATA[The Bitter Feeling of Technical Compromises]]></title>
-            <link>https://chris-besch.com/articles/technical_compromises</link>
-            <guid isPermaLink="false">/articles/technical_compromises</guid>
-            <pubDate>Thu, 25 Sep 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[My very personal troubles dealing with compromises, explained at an example of docker_cron with Renovate.
-Sometimes you really don't have to worry as much and trust your previous, careful considerations.]]></description>
+            <title><![CDATA[grub-install --removable for buggy UEFI]]></title>
+            <link>https://chris-besch.com/articles/grub_install_removable</link>
+            <guid isPermaLink="false">/articles/grub_install_removable</guid>
+            <pubDate>Fri, 08 Nov 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[Install Debian on a device with a broken NVRAM.]]></description>
             <author>mail@chris-besch.com (Christopher Besch)</author>
-            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/3548ef292f5ade7df6bc737602d59bd8_800_400.webp"/>
+            <enclosure length="0" type="image/webp" url="https://chris-besch.com/images/5c5afcd8efd6183c56c8c807a694a48f_800_400.webp"/>
         </item>
     </channel>
 </rss>
