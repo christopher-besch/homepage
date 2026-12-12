@@ -6,7 +6,7 @@ description: "
 "
 slug: raspberry_pi_docs
 date: "2026-07-28"
-tags: [raspberry_pi]
+tags: [hardware, raspberry_pi, linux]
 listed: false
 ---
 
