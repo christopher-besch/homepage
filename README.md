@@ -58,7 +58,6 @@ When things don't update properly, delete the cache.
 - [ ] pretty card after each article/photo with react, link to rss, tags
 - [ ] photography rss feed or articles on single or select photographs
 - [ ] add reference to RSS feed after each article; RSS article
-- [ ] link rott detector: check all outbound links
 
 # Nope (or later)
 - [ ] emoji in provided web font or svgs?

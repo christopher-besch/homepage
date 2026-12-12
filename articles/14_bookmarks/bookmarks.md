@@ -34,7 +34,7 @@ If you have something to recommend, feel free to tell me at [mail@chris-besch.co
 - [Beware of fast-math](https://simonbyrne.github.io/notes/fastmath/) by Simon Byrne
 - The Go Blog: [[ On | No ] syntactic support for error handling](https://go.dev/blog/error-syntax) by Robert Griesemer
 - [Differential Coverage for Debugging](https://research.swtch.com/diffcover) by Russ Cox
-- [Australia/Lord_Howe is the weirdest timezone](https://ssoready.com/blog/engineering/truths-programmers-timezones/) by Ulysse Carion
+- [Australia/Lord_Howe is the weirdest timezone](https://web.archive.org/web/20260217214217/https://ssoready.com/blog/engineering/truths-programmers-timezones/) by Ulysse Carion
 - [Package managers keep using git as a database, it never works out](https://nesbitt.io/2025/12/24/package-managers-keep-using-git-as-a-database.html) by Andrew Nesbitt
 - [Why JavaScript Needed Docker](https://nesbitt.io/2025/12/19/why-javascript-needed-docker.html) by Andrew Nesbitt
 - [Package managers that package package managers](https://nesbitt.io/2026/05/28/package-managers-that-package-package-managers.html) by Andrew Nesbitt
@@ -81,7 +81,7 @@ If you have something to recommend, feel free to tell me at [mail@chris-besch.co
 - [Sakura](https://aegir.org/words/sakura) by Aegir
 
 ### Games
-- [What never lived cannot die: Alienation, architecture, and NaissanceE](https://caneandrinse.com/alienation-architecture-and-naissancee/) by Jacob Geller
+- [What never lived cannot die: Alienation, architecture, and NaissanceE](https://web.archive.org/web/20241110110755/https://caneandrinse.com/alienation-architecture-and-naissancee/) by Jacob Geller
 - [Boneworks' Aesthetic of Substantiation](https://blog.giovanh.com/blog/2022/10/22/boneworks-aesthetic-of-substantiation/) by Giovan H.
 
 ### Philosophy

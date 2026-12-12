@@ -17,7 +17,8 @@
         "clean": "rm -rf build deploy cache",
         "clean_immich_portfolio": "rm -f cache/portfolio.json",
         "check_image_size": "! exiftool -if '($ImageWidth > 1600) or ($ImageHeight > 1600)' -filename -FileSize -ImageWidth -ImageHeight deploy/images",
-        "watch": "fswatch --one-per-batch --latency 0.1 --event Updated -r -0 ./articles/ ./src/ ./styles/ ./static ./cache | xargs -0 -I {} -n 1 npm run build"
+        "watch": "fswatch --one-per-batch --latency 0.1 --event Updated -r -0 ./articles/ ./src/ ./styles/ ./static ./cache | xargs -0 -I {} -n 1 npm run build",
+        "check_links": "node_modules/.bin/broken-link-checker --filter-level 3 --input https://chris-besch.com -o -r --user-agent 'Mozilla/5.0 (X11; Linux x86_64; rv:99.0) Gecko/20100101 Firefox/99.0'"
     },
     "devDependencies": {
         "@types/node": "^26.6.11",
